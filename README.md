@@ -36,7 +36,7 @@ I enjoy working on <b>embedded systems and machine learning</b>, I'm super passi
 An AI-powered digital twin of a building that you can walk through on a Meta Quest 3S, built with Unity 6, SpacetimeDB, NVIDIA Nemotron and on-device Whisper. A team of eight Nemotron agents predicts cascading failures, prices the damage from real lease terms and carries out the fix. In one run, expected losses fell from $244K to $4.8K, with 15/15 accuracy (vs. 11/15 without its tools) and ~38 ms multiplayer sync.
 </p>
 
-<h3 style="color: #9370DB;"> nightoracle <span style="font-size:0.8em; color:#BA55D3;">—| 1st Place, WeHack 2026</span></h3>
+<h3 style="color: #9370DB;"> nightoracle <span style="font-size:0.8em; color:#BA55D3;">| 1st Place, WeHack 2026</span></h3>
 <p style="color: #E6E6FA;">
 A real-time nighttime driving risk score app built using React, Python, FastAPI, Vultr Cloud, Gemini API, and a SenseCAP Indicator. Powered by a gradient boosting classifier trained on 50,000+ NHTSA crash records achieving 84.7% accuracy.
 </p>
