@@ -46,7 +46,7 @@ A real-time nighttime driving risk score app built using React, Python, FastAPI,
 An end-to-end monitoring pipeline aggregating satellite imagery, 50,000+ FBI crime records, and AIS data across 12+ global ports. Features transformer-based NLP models fine-tuned on maritime incident reports (91% F1-score) to predict port disruptions.
 </p>
 
-<h3 style="color: #9370DB;"> menopro </h3>
+<h3 style="color: #9370DB;"> menopro | multidisciplinary engineering project for SWEMatch Non-Competitive 25-26 cohort </h3>
 <p style="color: #E6E6FA;">
 An end-to-end iOS application and ML hardware pipeline. Uses signal fusion to engineer proxy skin conductance features, cutting hardware costs by ~60% and a Random Forest Regressor achieving 86.3% accuracy in predicting hot flash occurrences.
 </p>
